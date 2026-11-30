@@ -22,3 +22,4 @@ Thumbs.db
 # ok autograder local storage
 .ok_storage/
 *.ok_storage
+.ok_history
